@@ -1,0 +1,21 @@
+{
+  "name": "rufai-landing",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@solidjs/web": "^2.0.5",
+    "@tailwindcss/vite": "^4.3.5",
+    "solid-js": "^2.0.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "^3.0.1",
+    "vite": "^8.0.0"
+  }
+}
